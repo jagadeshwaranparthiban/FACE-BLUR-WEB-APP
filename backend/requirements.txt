@@ -1,0 +1,21 @@
+# Face Blur App — Backend Dependencies
+# Python 3.12 (Windows)
+#
+# NOTE: ffmpeg must also be installed separately (not a pip package):
+#   Windows: https://ffmpeg.org/download.html  (add to PATH)
+#   or via:  winget install Gyan.FFmpeg
+ 
+# Web framework
+flask==3.1.3
+flask-cors==6.0.2
+ 
+# Image / video processing
+opencv-python==4.13.0.92
+numpy==2.4.3
+ 
+# YOLOv8 face detection
+ultralytics==8.4.39
+ 
+# Deep learning backend (pulled by ultralytics — pin for reproducibility)
+torch==2.11.0
+torchvision==0.26.0
